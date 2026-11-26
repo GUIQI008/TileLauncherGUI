@@ -10,6 +10,11 @@
 
 </aside>
 
+## 下载与安装
+
+- 前往 [Releases 页面](https://github.com/GUIQI008/TileLauncherGUI/releases) 下载最新版（当前为 v1.6.6），也可以直接下载：[TileLauncherGUI.zip](https://github.com/GUIQI008/TileLauncherGUI/releases/download/v1.6.6/TileLauncherGUI.zip)
+- 下载后解压，直接运行解压目录里的 exe 即可，无需自行编译
+
 ## 使用前提：
 
 打开Windows设置中的开发人员模式，并确保电脑已经安装了Net8.0
